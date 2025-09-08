@@ -4,27 +4,43 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>Product Landing Page</title>
   </head>
   <body>
     <!-- Header Nav -->
     <header>
-      <div class="logo">
-        <img src="../assets/images/kilatablet.png" alt="Logo KilaTablet" />
-      </div>
-      <nav>
-        <ul>
+      <div class="navbar">
+        <div class="logo">
+          <img src="../assets/images/kilatablet-f.png" alt="Logo KilaTablet" />
+        </div>
+        <ul id="nav-links" class="nav-links">
           <li><a href="#features">Features</a></li>
           <li><a href="#how-it-works">How It Works</a></li>
           <li><a href="#pricing">Pricing</a></li>
         </ul>
-      </nav>
+        <div class="toggle_btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+
+      <div class="dropdown-menu">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </div>
     </header>
 
     <main>
       <!-- Hero Section -->
-      <section>
-        <div class="hero">
+      <section class="hero">
+        <div class="hero-inner">
           <h1>Stop Beli Botol, Mulai Beli Isinya.</h1>
           <h2>Solusi Bersih-bersih Rumah yang Revolusioner.</h2>
           <p>
@@ -32,18 +48,16 @@
             serbaguna yang ampuh, aman, dan ramah lingkungan. Ucapkan selamat
             tinggal pada botol plastik sekali pakai dan lemari yang penuh sesak.
           </p>
-        </div>
-        <div class="input-form">
-          <form>
+          <form class="cta">
             <input type="email" placeholder="Masukkan email Anda" required />
             <button type="submit">Dapatkan Info Terbaru</button>
           </form>
         </div>
       </section>
       <!-- Features Section -->
-      <section id="features">
+      <section id="features" class="feature">
         <h2>Features</h2>
-        <p>Bersih Maksimal, Sampah Minimal</p>
+        <p class="title">Bersih Maksimal, Sampah Minimal</p>
         <div class="feature-list">
           <div class="feature-item">
             <h3>Ramah Lingkungan</h3>
@@ -86,11 +100,11 @@
         </div>
       </section>
       <!-- How It Works Section -->
-      <section id="how-it-works">
+      <section id="how-it-works" class="works">
         <h2>How It Works</h2>
-        <p>Hanya 3 Langkah Sederhana</p>
-        <div class="how-it-works-list">
-          <div class="how-it-works-item">
+        <p class="title">Hanya 3 Langkah Sederhana</p>
+        <div class="works-list">
+          <div class="works-item">
             <h3>1. Isi</h3>
             <p>
               Isi botol semprot 500 ml Anda dengan air keran biasa. Anda bisa
@@ -98,7 +112,7 @@
               sudah Anda miliki.
             </p>
           </div>
-          <div class="how-it-works-item">
+          <div class="works-item">
             <h3>2. Masukkan</h3>
             <p>
               Masukkan satu buah Kila Tablet ke dalam botol. Anda akan melihat
@@ -106,7 +120,7 @@
               dikocok.
             </p>
           </div>
-          <div class="how-it-works-item">
+          <div class="works-item">
             <h3>3. Semprot!</h3>
             <p>
               Kocok botol hingga tablet larut sempurna. Sekarang Anda siap
@@ -114,16 +128,16 @@
             </p>
           </div>
           <div class="video">
-            <video width="320" height="240" controls autoplay loop>
+            <video controls autoplay loop>
               <source src="../assets/video/kilatablet.mp4" type="video/mp4" />
             </video>
           </div>
         </div>
       </section>
       <!-- Pricing Section -->
-      <section id="pricing">
+      <section id="pricing" class="pricing">
         <h2>Pricing</h2>
-        <p>Paket Hemat untuk Rumah Bersih</p>
+        <p class="title">Paket Hemat untuk Rumah Bersih</p>
         <div class="pricing-list">
           <div class="pricing-item">
             <h3>Starter Pack</h3>
@@ -147,26 +161,30 @@
       </section>
     </main>
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
       <div class="footer-logo">
-        <img src="../assets/images/kilatablet.png" alt="Logo KilaTablet" />
+        <img src="../assets/images/kilatablet-w.png" alt="Logo KilaTablet" />
       </div>
       <p>
         <span class="footer-title"
           >Bersih Lebih Baik. Untuk Anda dan Bumi.</span
         >
+        <br />
         Kami percaya bahwa rumah yang bersih tidak harus mengorbankan kesehatan
         planet kita. Kila hadir untuk menyediakan solusi pembersih yang efektif,
         aman, dan berkelanjutan bagi setiap rumah di Indonesia.
       </p>
+      <hr />
       <div class="footer-content">
         <p>&copy; 2025 Kila Tablet. All rights reserved.</p>
-        <p>
-          <a href="#features">Features</a> |
-          <a href="#how-it-works">How It Works</a> |
-          <a href="#pricing">Pricing</a>
-        </p>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
       </div>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
